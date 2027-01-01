@@ -11,3 +11,7 @@ node_modules
 .idea/**/usage.statistics.xml
 .idea/**/dictionaries
 .idea/**/shelf
+.idea/**/AugmentWebviewStateStore.xml
+
+# Python
+__pycache__/
